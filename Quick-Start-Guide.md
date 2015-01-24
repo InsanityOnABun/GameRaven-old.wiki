@@ -1,9 +1,9 @@
 Once the app is running and the Board Jumper has finished loading...
 
-<img align="right" src="https://raw.githubusercontent.com/InsanityOnABun/GameRaven/master/wiki_res/navpull.png">  
+<img align="right" src="https://raw.github.com/InsanityOnABun/GameRaven/master/wiki_res/navpull.png">  
 * Open the Navigation Drawer by pressing the menu key, pressing the nav drawer button top left, or drag from the left edge of the screen to the right
 
-![Settings Button](https://raw.github.com/InsanityOnABun/GameRaven/dev/wiki_res/settingsbtn.png)  
+![Settings Button](https://raw.github.com/InsanityOnABun/GameRaven/master/wiki_res/settingsbtn.png)  
 * If necessary, scroll down, then press "Settings"
 
 ![Manage Accounts Button](https://raw.github.com/InsanityOnABun/GameRaven/dev/wiki_res/manageaccbtn.png)  
